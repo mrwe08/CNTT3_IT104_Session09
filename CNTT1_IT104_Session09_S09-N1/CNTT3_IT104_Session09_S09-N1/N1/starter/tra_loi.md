@@ -1,0 +1,3 @@
+- 390 px: Điều hướng có 2 dòng (`y` ≈ 70.4: 3 liên kết; `y` ≈ 104.0: 1 liên kết). Danh sách nhãn có 7 dòng (`y` ≈ 336.5, 380.1, 423.7, 467.3, 510.9, 554.5 và 598.1; dòng đầu có 2 nhãn).
+- 1280 px: Điều hướng có 1 dòng (`y` ≈ 70.4). Danh sách nhãn có 2 dòng (`y` ≈ 266.5: 6 nhãn; `y` ≈ 310.1: 2 nhãn).
+- Vì danh sách flex ban đầu không cho phép xuống dòng nên các nhãn cố nằm cùng một hàng; tổng chiều rộng nhãn cộng lề vượt khung điện thoại và làm trang tràn ngang.
